@@ -1,11 +1,11 @@
-### **¡Repositorio que se ocupa del Testing para el problema 1!**
+### **¡Repositorio que se ocupa del Testing para el Problema 3!**
 <div align="center">
 
-# Testing problema 1
+# Testing problema 3
 
 </div>
 
-Este repositorio contiene la implementación, desarrollo de los casos de pruebas y las pruebas generadas para JUnit del problema 1.
+Este repositorio contiene la implementación, desarrollo de los casos de pruebas y las pruebas generadas para JUnit del problema 3.
 
 La realización de cada apartado ha sido realizada por cada una de las parejas que fueron definidas. El reparto del trabajo se adjunta a continuación:
 
