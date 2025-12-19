@@ -33,7 +33,7 @@ Se adjunta también el documento en el que se aborda brevemente el plan de prueb
   </tr>
   <tr>
     <td align="center">
-      <a [href="https://github.com/user-attachments/files/24243953/ISO2-2025-Grupo3c1-Testing-P3.pdf">
+      <a href="https://github.com/user-attachments/files/24243953/ISO2-2025-Grupo3c1-Testing-P3.pdf">
         <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
         <strong>ISO2-2025-Grupo3c1-Testing-P3.pdf</strong>
       </a>
