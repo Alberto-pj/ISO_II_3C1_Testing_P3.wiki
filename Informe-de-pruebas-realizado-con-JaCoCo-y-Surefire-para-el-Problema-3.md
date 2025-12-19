@@ -1,4 +1,4 @@
-Esta página contiene el informe de pruebas realizado por Alberto Barato Lindo y Jorge Assis de Oliveira Cancho usando los plugins de JaCoCo y Surefire.
+![alt](url)Esta página contiene el informe de pruebas realizado por Alberto Barato Lindo y Jorge Assis de Oliveira Cancho usando los plugins de JaCoCo y Surefire.
 Las imágenes mostradas a continuación muestran los documentos resultantes de la ejecución de los tests, se muestra tanto el informe generado por Surefire como por JaCoCo.
 
 
@@ -13,6 +13,4 @@ Las imágenes mostradas a continuación muestran los documentos resultantes de l
 **Informe generado por JaCoCo**
 
 <br><br>
-Para obtener información más detalla acerca de la elección de los valores de prueba, la estrategia de combinación y cobertura y un análisis más detallado de los resultados de ejecución de las pruebas, se recomienda acceder al siguiente documento, que aborda todos estos aspectos.
-
-[Informe realización de pruebas para el problema 3](https://github.com/user-attachments/files/24255438/ISOFT2-25-26-ET.01-3C1.zip)
+Para obtener información más detalla acerca de la elección de los valores de prueba, la estrategia de combinación y cobertura y un análisis más detallado de los resultados de ejecución de las pruebas, se recomienda acceder al siguiente documento, que aborda todos estos aspectos.[Informe realización de pruebas para el problema 3](https://github.com/user-attachments/files/24255438/ISOFT2-25-26-ET.01-3C1.zip)
