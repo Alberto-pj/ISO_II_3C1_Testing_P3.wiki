@@ -14,4 +14,5 @@ Informe generado por JaCoCo
 
 <br><br>
 Para obtener información más detalla acerca de la elección de los valores de prueba, la estrategia de combinación y cobertura y un análisis más detallado de los resultados de ejecución de las pruebas, se recomienda acceder al siguiente documento, que aborda todos estos aspectos.
+
 [Informe realización de pruebas para el problema 3](https://github.com/user-attachments/files/24255438/ISOFT2-25-26-ET.01-3C1.zip)
