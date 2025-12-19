@@ -1,4 +1,5 @@
 Esta página contiene el informe de pruebas realizado por Alberto Barato Lindo y Jorge Assis de Oliveira Cancho usando los plugins de JaCoCo y Surefire.
+
 Las imágenes mostradas a continuación muestran los documentos resultantes de la ejecución de los tests, se muestra tanto el informe generado por Surefire como por JaCoCo.
 
 
