@@ -15,14 +15,6 @@ La realización de cada apartado ha sido realizada por cada una de las parejas q
 | **Problema 3 (ET.02.02)** | **Paso 2: Diseño de Casos de Prueba (Ejercicio Teórico)** | Adrián Delgado Martínez - Andrés Doncel Rodríguez de Diego|
 | **Problema 3 (ET.02.02)** | **Paso 3: Implementación de Pruebas jUnit (Prácticas)** | Alberto Barato - Jorge Assís de Oliveira |
 
-
-Se adjunta a continuación el documento que contiene el Diseño de Casos de Prueba realizado por Adrián Delgado Martínez y Andrés Doncel Rodríguez de Diego.
-
-[Descargar Documento PDF - ISO2_2025_GRUPO3C01_TESTING_P3.pdf](https://github.com/user-attachments/files/24243953/ISO2-2025-Grupo3c1-Testing-P3.pdf)
-
-Se adjunta también el documento en el que se aborda brevemente el plan de pruebas definido y la implementación de las mismas. Este documento ha sido realizado por Alberto Barato Lindo y Jorge Assis de Oliveira Cancho.
-
-[Descargar Documento PDF -  Informe_ISO2_2025_GRUPO3C01_TESTING_P3.pdf](https://github.com/user-attachments/files/24257246/Informe_realizacion_pruebas_Problema3.1.pdf)
 <br>
 <br>
 
