@@ -35,7 +35,7 @@ Se adjunta también el documento en el que se aborda brevemente el plan de prueb
     <td align="center">
       <a href="https://github.com/cocoft583/ISO_II_3C1_Testing_P2/blob/a56587237a40c59c9b2b0ac7d93dca82186361cc/doc/ISO2-2025-Grupo3c1-Testing-P2.pdf">
         <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
-        <strong>ISO2-2025-Grupo3c1-Testing-P2.pdf</strong>
+        <strong>ISO2-2025-Grupo3c1-Testing-P3.pdf</strong>
       </a>
     </td>
     <td>
@@ -47,7 +47,7 @@ Se adjunta también el documento en el que se aborda brevemente el plan de prueb
     <td align="center">
       <a href="https://github.com/user-attachments/files/24257246/Informe_realizacion_pruebas_Problema3.1.pdf">
         <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
-        <strong>Informe-ISO2-2025-Grupo3c1-Testing-P2.pdf</strong>
+        <strong>Informe-ISO2-2025-Grupo3c1-Testing-P3.pdf</strong>
       </a>
     </td>
     <td>
