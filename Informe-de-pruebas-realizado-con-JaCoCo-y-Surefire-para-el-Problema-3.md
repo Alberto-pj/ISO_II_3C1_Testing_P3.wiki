@@ -8,7 +8,7 @@ Las imágenes mostradas a continuación muestran los documentos resultantes de l
 <img width="1467" height="172" alt="Captura de pantalla 2025-12-19 a las 10 59 03" src="https://github.com/user-attachments/assets/f2170469-d53c-44bd-8aa1-13baa0c82fc8" />
 Informes generados por Surefire
 
-<br>
+<br><br>
 <img width="1467" height="183" alt="Captura de pantalla 2025-12-19 a las 11 00 05" src="https://github.com/user-attachments/assets/9a260213-0116-4330-b68c-2be6c11d01bc" />
 Informe generado por JaCoCo
 
