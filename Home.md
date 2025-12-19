@@ -39,21 +39,21 @@ Se adjunta también el documento en el que se aborda brevemente el plan de prueb
       </a>
     </td>
     <td>
-      Diseño de Casos de Prueba realizado por <strong>David Dionisio Laureano</strong> y
-      <strong>Sebastián Medina Sánchez</strong>.
+      Diseño de Casos de Prueba realizado por <strong>Adrián Delgado Martínez</strong> y
+      <strong>Andrés Doncel Rodríguez de Diego</strong>.
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/cocoft583/ISO_II_3C1_Testing_P2/blob/main/doc/Informe-ISO2-2025-Grupo3c1-Testing-P2.pdf">
+      <a href="https://github.com/user-attachments/files/24257246/Informe_realizacion_pruebas_Problema3.1.pdf">
         <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
         <strong>Informe-ISO2-2025-Grupo3c1-Testing-P2.pdf</strong>
       </a>
     </td>
     <td>
       Documento que describe el plan de pruebas y su implementación, elaborado por
-      <strong>Andrés Doncel Rodríguez de Diego</strong> y
-      <strong>Adrián Delgado Martínez</strong>.
+      <strong>Alberto Barato Lindo</strong> y
+      <strong>Jorge Assis de Oliveira Cancho</strong>.
     </td>
   </tr>
 </table>
