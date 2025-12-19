@@ -22,4 +22,4 @@ Se adjunta a continuación el documento que contiene el Diseño de Casos de Prue
 
 Se adjunta también el documento en el que se aborda brevemente el plan de pruebas definido y la implementación de las mismas. Este documento ha sido realizado por Alberto Barato Lindo y Jorge Assis de Oliveira Cancho.
 
-[Descargar Documento PDF -  Informe_ISO2_2025_GRUPO3C01_TESTING_P3.pdf](https://github.com/user-attachments/files/24257145/Informe_realizacion_pruebas_Problema3.pdf)
+[Descargar Documento PDF -  Informe_ISO2_2025_GRUPO3C01_TESTING_P3.pdf](https://github.com/user-attachments/files/24257246/Informe_realizacion_pruebas_Problema3.1.pdf)
