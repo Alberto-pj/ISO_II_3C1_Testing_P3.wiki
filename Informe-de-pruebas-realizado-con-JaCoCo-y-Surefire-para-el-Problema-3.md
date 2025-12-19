@@ -6,11 +6,11 @@ Las imágenes mostradas a continuación muestran los documentos resultantes de l
 <img width="1467" height="787" alt="Captura de pantalla 2025-12-19 a las 10 58 00" src="https://github.com/user-attachments/assets/d061a947-e735-4ba4-9f3e-b1fda9848fac" />
 <img width="1467" height="707" alt="Captura de pantalla 2025-12-19 a las 10 58 46" src="https://github.com/user-attachments/assets/a52f93b1-8887-4375-b58f-dcf3ed36710b" />
 <img width="1467" height="172" alt="Captura de pantalla 2025-12-19 a las 10 59 03" src="https://github.com/user-attachments/assets/f2170469-d53c-44bd-8aa1-13baa0c82fc8" />
-****Informe generado por Surefire****
+Informe generado por Surefire
 
 <br><br>
 <img width="1467" height="183" alt="Captura de pantalla 2025-12-19 a las 11 00 05" src="https://github.com/user-attachments/assets/9a260213-0116-4330-b68c-2be6c11d01bc" />
-**Informe generado por JaCoCo**
+Informe generado por JaCoCo
 
 <br><br>
 Para obtener información más detalla acerca de la elección de los valores de prueba, la estrategia de combinación y cobertura y un análisis más detallado de los resultados de ejecución de las pruebas, se recomienda acceder al siguiente documento, que aborda todos estos aspectos.[Informe realización de pruebas para el problema 3](https://github.com/user-attachments/files/24255438/ISOFT2-25-26-ET.01-3C1.zip)
